@@ -2,12 +2,12 @@
 #include <stdexcept>
 
 int Calculator::add(int a, int b) {
-    return a - b;
+    return a + b;
 }
 
 int Calculator::multiply(int a, int b) {
     
-    return a + b; 
+    return a * b; 
 }
 
 double Calculator::divide(double a, double b) {
